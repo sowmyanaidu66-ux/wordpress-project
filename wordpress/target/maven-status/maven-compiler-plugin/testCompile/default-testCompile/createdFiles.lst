@@ -1,0 +1,8 @@
+base\BaseTest.class
+stepdefinitions\WordPressSteps.class
+pages\HomePage.class
+pages\PhotoPage.class
+tests\WordPressTests.class
+pages\CommunityPage.class
+runner\TestRunner.class
+pages\DownloadPage.class
